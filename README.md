@@ -11,7 +11,7 @@ Building software for scientific and engineering problems, with a focus on numer
 
 🔭 **[PRISM](https://github.com/pier-astro/prism-spec)** — Scientific modelling and multidimensional data analysis.
 
-🤖 **[Musetto](https://github.com/pier-astro/musetto)** — Scientific data reduction AI assistant.
+🤖 **[Musetto](https://github.com/pier-astro/musetto)** — Agent-ready scientific data reduction.
 
 🍷 **[RED-WINE](https://github.com/pier-astro/red-wine)** — Relativistic spectral modelling.
 
