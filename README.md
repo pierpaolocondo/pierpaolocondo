@@ -11,6 +11,8 @@ Building software for scientific and engineering problems, with a focus on numer
 
 🔭 **[PRISM](https://github.com/pierpaolocondo/prism-spec)** — Scientific modelling and multidimensional data analysis.
 
+🧠 **[SciSkills](https://github.com/pierpaolocondo/sci-skills)** — Agent skills for scientific coding, writing and editing.
+
 🔌 **[fits-mcp](https://github.com/pierpaolocondo/fits-mcp)** — Efficient, scientifically aware FITS exploration for AI agents.
 
 🤖 **[Musetto](https://github.com/pierpaolocondo/musetto)** — Agent-ready scientific data reduction.
